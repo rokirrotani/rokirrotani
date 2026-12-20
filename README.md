@@ -63,6 +63,7 @@
 
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&amp;logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&amp;logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&amp;logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&amp;logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&amp;logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&amp;logoColor=white)
@@ -74,8 +75,8 @@
 ## GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rokirrotani&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent" alt="Statistiche GitHub di Roki">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rokirrotani&amp;layout=compact&amp;hide_border=true&amp;theme=transparent" alt="Linguaggi più usati nei repository">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rokirrotani&amp;show_icons=true&amp;hide=rank&amp;hide_border=true&amp;theme=transparent" alt="Statistiche GitHub di Roki">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rokirrotani&amp;layout=compact&amp;langs_count=10&amp;hide_border=true&amp;theme=transparent" alt="Linguaggi più usati nei repository">
 </p>
 
 <p align="center">Interessato a collaborazioni e progetti software? <a href="https://linkedin.com/in/roki-rrotani-903313274">Scrivimi su LinkedIn</a>.</p>
