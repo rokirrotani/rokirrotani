@@ -43,14 +43,20 @@
 
 ### NASA Space Apps Challenge
 
+<p align="center">
+  <a href="https://github.com/NASA-SPACEAPP-2026/Space-Mission-Design-Game">
+    <img src="https://raw.githubusercontent.com/NASA-SPACEAPP-2026/Space-Mission-Design-Game/main/public/landing/img/gameplay-poster.jpg" alt="ExoPlay: Global Nominee, NASA Space Apps Challenge 2026" width="800">
+  </a>
+</p>
+
 - **[ExoPlay — NASA Space Apps Challenge 2026](https://github.com/NASA-SPACEAPP-2026/Space-Mission-Design-Game)** · **Global Nominee** — gioco educativo che usa la gamification per rendere coinvolgente la progettazione di missioni e sistemi spaziali. [Scheda del team NASA](https://www.spaceappschallenge.org/2026/find-a-team/exoplay/).
 - **[Exobabel — Team Buktu, NASA Space Apps Challenge 2025](https://github.com/rokirrotani/spaceapps-teambuktu)** — piattaforma per esplorare esopianeti con visualizzazione 3D e strumenti basati su AI/ML. Ho contribuito alla visualizzazione Three.js, al frontend React e all'ottimizzazione mobile. [Demo live](https://exobabel.wiki/).
+- **[NASA Space Apps Challenge 2024](https://github.com/rokirrotani/PROJECT-NASA-42)** — progetto Orrery realizzato per la challenge.
 
 ### Web app e altri progetti
 
 - **[MountainHut — Team 09](https://github.com/TEAM-09-SE2/SE2-MountainHut-Team09)** — web app per escursionisti e gestori di rifugi: prenotazioni dei pasti, gestione del rifugio, registrazione delle escursioni e avvisi di sicurezza. React, Vite, Express e PostgreSQL.
 - **[TrainingLeveling](https://github.com/rokirrotani/TrainingLeveling)** — app mobile-web per piani di allenamento, missioni e progressi; frontend React/TypeScript, backend Rust/Axum e SQLite.
-- **[NASA Space Apps 2024](https://github.com/rokirrotani/PROJECT-NASA-42)** — progetto Orrery realizzato per la challenge.
 - **[CoTrippy](https://github.com/rokirrotani/CoTrippy-Final-Realize)** — web app per organizzare viaggi.
 
 ## Tecnologie
