@@ -69,7 +69,7 @@
 ## GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rokirrotani&amp;show_icons=true&amp;hide=rank&amp;hide_border=true&amp;theme=transparent" alt="Statistiche GitHub di Roki">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rokirrotani&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;theme=transparent" alt="Statistiche GitHub pubbliche di Roki, incluso il rank">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rokirrotani&amp;layout=compact&amp;langs_count=10&amp;hide_border=true&amp;theme=transparent" alt="Linguaggi più usati nei repository">
 </p>
 
